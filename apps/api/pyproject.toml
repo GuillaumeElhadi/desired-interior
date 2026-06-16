@@ -10,7 +10,7 @@ dependencies = [
   "structlog>=25.1",
   "fal-client>=0.10",
   "Pillow>=10.0",
-  "python-multipart>=0.0.9",
+  "python-multipart>=0.0.31",
   "tenacity>=9.0",
 ]
 
